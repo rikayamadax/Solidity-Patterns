@@ -1,0 +1,13 @@
+# Solidity Patterns Notebook
+
+Personal playground for collecting and revisiting small Solidity patterns.
+
+The goal is to have tiny, focused contracts that demonstrate common idioms:
+
+- ownership and access control
+- pull payments and withdrawal patterns
+- reentrancy-safe external calls
+- minimal upgradeability / proxy sketches
+
+Nothing here is meant to be production-ready. This is mainly for learning,
+code reading, and trying ideas in isolation.
