@@ -19,3 +19,9 @@ code reading, and trying ideas in isolation.
 - `contracts/ReentrancyGuardPattern.sol` – lightweight guard for testing patterns
 
 Later on this may grow with a couple of proxy sketches and gas experiments.
+
+## Ideas for later
+
+- gas usage notes for each pattern
+- split out a small section comparing different ownership styles
+- maybe add a couple of failing patterns as "what not to do" examples
