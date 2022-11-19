@@ -1,0 +1,4 @@
+random thoughts:
+- try Foundry later for quick pattern tests
+- check how these behave on different EVM forks
+- maybe add an emergency stop / circuit breaker snippet
