@@ -1,20 +1,20 @@
+# Local environment
+.env
+.env.local
+
 # Build artifacts
 build/
 artifacts/
+
+# Project notes
+notes/
+AGENTS.md
 
 # Node and tooling
 node_modules/
 .cache/
 
-# Local environment
-.env
-.env.local
-
 # Editor files
 .vscode/
 .idea/
 *.swp
-
-# Project notes
-AGENTS.md
-notes/
